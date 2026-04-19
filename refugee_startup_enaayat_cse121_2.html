@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Refugee ID Chain Project</title>
+
+  <!-- Standard Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Arial&family=Times+New+Roman&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* BASIC RESET */
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #F9F8F5;
+      color: #1C1C1C;
+      line-height: 1.6;
+    }
+
+    /* NAVIGATION BAR */
+    #navbar {
+      background-color: #F9F8F5;
+      border-bottom: 1px solid #E0DDD8;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative; 
+    }
+
+    .logo-text {
+      color: #2B6651;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links-list {
+      list-style: none;
+      display: flex;
+    }
+
+    .nav-links-list li {
+      margin-left: 25px;
+    }
+
+    .nav-links-list a {
+      text-decoration: none;
+      color: #666660;
+      font-size: 14px;
+    }
+
+    .contact-button {
+      background-color: #2B6651;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+    }
+
+    /* HERO SECTION */
+    #hero-section {
+      padding: 80px 20px;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .sdg-badge {
+      background-color: #EAF2EE;
+      color: #2B6651;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .green-text {
+      color: #2B6651;
+    }
+
+    .hero-p {
+      color: #666660;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* BUTTONS */
+    .main-btn {
+      background-color: #2B6651;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin: 5px;
+    }
+
+    .outline-btn {
+      border: 2px solid #2B6651;
+      color: #2B6651;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin: 5px;
+    }
+
+    /* STATS BAR */
+    #stats-bar {
+      background-color: white;
+      border-top: 1px solid #E0DDD8;
+      border-bottom: 1px solid #E0DDD8;
+      padding: 40px;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      text-align: center;
+      margin: 10px;
+    }
+
+    .stat-number {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2B6651;
+      display: block;
+    }
+
+    /* COMMON SECTION STYLES */
+    .content-section {
+      padding: 60px 50px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    /* TWO COLUMN BOXES */
+    .row {
+      display: flex;
+      gap: 30px;
+    }
+
+    .column {
+      flex: 1;
+    }
+
+    .small-card {
+      background: white;
+      border: 1px solid #E0DDD8;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    /* FEATURES GRID */
+    .features-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .feature-box {
+      background: white;
+      border: 1px solid #E0DDD8;
+      padding: 20px;
+      width: 30%; 
+      min-width: 250px;
+      border-radius: 10px;
+    }
+
+    /* HOW IT WORKS SECTION */
+    #how {
+      background-color: #FFFFFF;
+      border-top: 1px solid #E0DDD8;
+      border-bottom: 1px solid #E0DDD8;
+    }
+
+    .steps-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .step-box {
+      flex: 1;
+    }
+
+    .step-num {
+      font-size: 40px;
+      color: #E0DDD8;
+      font-weight: bold;
+    }
+
+    /* FOOTER */
+    #footer {
+      background-color: #F0EDE8;
+      padding: 40px 50px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div id="navbar">
+    <a href="#" class="logo-text">Refugee ID Chain</a>
+    <ul class="nav-links-list">
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#contact" class="contact-button" style="color: white;">Get In Touch</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div id="hero-section">
+    <div class="sdg-badge">SDG 16 — Peace, Justice &amp; Institutions</div>
+    <h1>A Secure Digital ID for <span class="green-text">Every Displaced Person</span></h1>
+    <p class="hero-p">
+      This project uses blockchain and AI to give refugees a digital identity so they can access healthcare, banking, and legal rights.
+    </p>
+    <a href="#features" class="main-btn">Learn More</a>
+    <a href="#contact" class="outline-btn">Partner With Us</a>
+  </div>
+
+  <!-- STATS -->
+  <div id="stats-bar">
+    <div class="stat-box">
+      <span class="stat-number">100M+</span>
+      <span>Displaced people</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-number">1 in 3</span>
+      <span>Lack formal ID</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-number">Privacy</span>
+      <span>GDPR Compliant</span>
+    </div>
+  </div>
+
+  <!-- PROBLEM SECTION -->
+  <div class="content-section" id="problem">
+    <div class="row">
+      <div class="column">
+        <h2 class="section-title">The Problem</h2>
+        <p>Over 100 million people arrive in new countries with no passport or proof of who they are. Without ID, they cannot go to hospitals, schools, or banks.</p>
+      </div>
+      <div class="column">
+        <div class="small-card">
+          <h3>No Healthcare</h3>
+          <p>People are turned away from clinics without papers.</p>
+        </div>
+        <div class="small-card">
+          <h3>No Banking</h3>
+          <p>It is impossible to open a bank account without ID.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="content-section" id="features">
+    <h2 class="section-title" style="text-align: center;">Our Features</h2>
+    <div class="features-container">
+      <div class="feature-box">
+        <h3>🔒 Blockchain</h3>
+        <p>Data is stored securely on a digital ledger.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🤖 AI Biometrics</h3>
+        <p>Face and fingerprint scans for identity.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📱 Mobile App</h3>
+        <p>An app to store birth certificates and diplomas.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div id="how">
+    <div class="content-section">
+      <h2 class="section-title" style="text-align: center;">How It Works</h2>
+      <div class="steps-container">
+        <div class="step-box">
+          <div class="step-num">01</div>
+          <h3>Registration</h3>
+          <p>A volunteer helps the refugee register on the app with a biometric scan.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">02</div>
+          <h3>Verification</h3>
+          <p>AI checks the scan against records to confirm the person is who they say they are.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">03</div>
+          <h3>Save</h3>
+          <p>The ID is encrypted and saved. The refugee now has his own private digital key.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">04</div>
+          <h3>Access</h3>
+          <p>The person can now use a QR code to check in at hospitals or schools.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT BANNER -->
+  <div id="contact" style="background-color: #2B6651; color: white; padding: 60px; text-align: center;">
+    <h2>Help us give 100 million people an identity</h2>
+    <br>
+    <a href="mailto:contact@refugeeidchain.org" class="main-btn" style="background-color: white; color: #2B6651;">Email Us</a>
+  </div>
+
+  <!-- FOOTER -->
+  <div id="footer">
+    <p>© 2026 Refugee ID Chain - Built by Enaayat Atwal</p>
+    <div>
+      <a href="#" style="margin-left: 10px; color: #666660; text-decoration: none;">Privacy</a>
+      <a href="#" style="margin-left: 10px; color: #666660; text-decoration: none;">Guidelines</a>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // This script makes things fade in when we scroll
+    var allTheBoxes = document.querySelectorAll('.small-card, .feature-box, .stat-box, .step-box');
+
+    function checkScroll() {
+      for (var i = 0; i < allTheBoxes.length; i++) {
+        var myBox = allTheBoxes[i];
+        var boxPosition = myBox.getBoundingClientRect().top;
+        var screenPosition = window.innerHeight;
+
+        // If the box is visible on the screen
+        if (boxPosition < screenPosition - 50) {
+          myBox.style.opacity = "1"; 
+          myBox.style.transition = "1s";
+        } else {
+          myBox.style.opacity = "0";
+        }
+      }
+    }
+
+    // Run the function when the page scrolls
+    window.addEventListener('scroll', checkScroll);
+    // Run it once on load
+    checkScroll();
+  </script>
+
+</body>
+</html>
